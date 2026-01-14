@@ -1,0 +1,21 @@
+{
+  "name": "Mercado 360° Marketplace",
+  "short_name": "Mercado360",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "description": "Mercado 360° - Tudo o que você precisa, em um só lugar.",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192.png?text=M360",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512.png?text=M360",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
